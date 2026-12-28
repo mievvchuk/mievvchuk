@@ -1,16 +1,25 @@
-## Hi there 👋
+![Mykhailo — Full-stack developer](assets/header.svg)
 
-<!--
-**mievvchuk/mievvchuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a fourth-year software development student working on web applications, desktop software and automation tools.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Tasko.ai](https://github.com/mievvchuk/Tasko.ai)**  
+A freelance marketplace and project workspace with Kanban boards, messaging and an AI assistant.  
+`TypeScript` · `React` · `NestJS` · `PostgreSQL`
+
+**[Lab Submission Queue](https://github.com/mievvchuk/lab-submission-queue-bot)**  
+A Telegram bot and Mini App for managing lab submissions, class schedules and student grades.  
+`Go` · `React` · `TypeScript` · `PostgreSQL`
+
+**[PortPrint](https://github.com/mievvchuk/PortPrint)**  
+A Windows printing service for sending documents through Telegram, previewing pages and managing print jobs locally.  
+`Go` · `React` · `Python`
+
+## Technologies
+
+**Frontend** — TypeScript, JavaScript, React, HTML, CSS  
+**Backend** — Node.js, NestJS, Go, Python  
+**Data & tools** — PostgreSQL, Prisma, Docker, Git
+
+[All repositories](https://github.com/mievvchuk?tab=repositories)
