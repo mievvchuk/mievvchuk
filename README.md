@@ -1,7 +1,9 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header.svg" width="100%" alt="Mykhailo Yevchuk — Full-stack developer">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sunset-dark.svg">
+  <img src="assets/sunset.svg" width="100%" alt="Mykhailo Yevchuk — Full-stack developer">
 </picture>
 </p>
 
